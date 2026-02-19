@@ -57,8 +57,10 @@ ul li{
     font-size: 15px;
     cursor: pointer;
     user-select: none;
-    padding: 10px 8px 10px 40px;
+    padding: 10px 8px 10px 50px;
     position: relative;
+    display: flex;
+    align-items: center;
 }
 
 ul li::before{
@@ -77,3 +79,20 @@ ul li.done{
     color: #555;
     text-decoration: line-through;
 }
+
+ul li span{
+    position: absolute;
+    right: 0;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    color: black;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 30px;
+}
+
+ul li span:hover{
+    background-color: #9e9797;
+}
+
